@@ -1,97 +1,97 @@
 {
   "scrape_date": "2026-12-25",
-  "scrape_time": "2026-12-25 14:38:41",
+  "scrape_time": "2026-12-25 19:21:37",
   "commodities": [
     {
       "name": "菜油",
       "url": "https://finance.sina.com.cn/futures/quotes/OI0.shtml",
       "date": "2026-12-25",
-      "close_price": 9225.0,
+      "close_price": 9246.0,
       "open_price": 9310.0,
       "high": 9330.0,
       "low": 9212.0,
       "prev_settle": 9320.0,
-      "change": -95.0,
-      "volume": 232300,
-      "open_interest": 173503
+      "change": -74.0,
+      "volume": 231141,
+      "open_interest": 182067
     },
     {
       "name": "菜粕",
       "url": "https://finance.sina.com.cn/futures/quotes/RM0.shtml",
       "date": "2026-12-25",
-      "close_price": 2184.0,
+      "close_price": 2182.0,
       "open_price": 2203.0,
       "high": 2209.0,
       "low": 2171.0,
       "prev_settle": 2206.0,
-      "change": -22.0,
-      "volume": 619615,
-      "open_interest": 414773
+      "change": -24.0,
+      "volume": 617611,
+      "open_interest": 433348
     },
     {
       "name": "豆油",
       "url": "https://finance.sina.com.cn/futures/quotes/Y0.shtml",
       "date": "2026-12-25",
-      "close_price": 8226.0,
+      "close_price": 8225.0,
       "open_price": 8308.0,
       "high": 8326.0,
-      "low": 8225.0,
+      "low": 8223.0,
       "prev_settle": 8307.0,
-      "change": -81.0,
-      "volume": 546834,
-      "open_interest": 166595
+      "change": -82.0,
+      "volume": 548990,
+      "open_interest": 183751
     },
     {
       "name": "豆粕",
       "url": "https://finance.sina.com.cn/futures/quotes/M0.shtml",
       "date": "2026-12-25",
-      "close_price": 2910.0,
+      "close_price": 2911.0,
       "open_price": 2944.0,
       "high": 2950.0,
       "low": 2895.0,
       "prev_settle": 2955.0,
-      "change": -45.0,
-      "volume": 1991118,
-      "open_interest": 985856
+      "change": -44.0,
+      "volume": 1983385,
+      "open_interest": 1020327
     },
     {
       "name": "豆一",
       "url": "https://finance.sina.com.cn/futures/quotes/A0.shtml",
       "date": "2026-12-25",
-      "close_price": 5019.0,
+      "close_price": 5021.0,
       "open_price": 4989.0,
       "high": 5044.0,
       "low": 4971.0,
       "prev_settle": 5026.0,
-      "change": -7.0,
-      "volume": 245819,
-      "open_interest": 180304
+      "change": -5.0,
+      "volume": 245445,
+      "open_interest": 187187
     },
     {
       "name": "豆二",
       "url": "https://finance.sina.com.cn/futures/quotes/B0.shtml",
       "date": "2026-12-25",
-      "close_price": 3779.0,
+      "close_price": 3775.0,
       "open_price": 3824.0,
       "high": 3833.0,
       "low": 3764.0,
       "prev_settle": 3840.0,
-      "change": -61.0,
-      "volume": 149480,
-      "open_interest": 114612
+      "change": -65.0,
+      "volume": 149521,
+      "open_interest": 120317
     },
     {
       "name": "棕榈油",
       "url": "https://finance.sina.com.cn/futures/quotes/P0.shtml",
       "date": "2026-12-25",
-      "close_price": 9331.0,
+      "close_price": 9350.0,
       "open_price": 9407.0,
       "high": 9498.0,
       "low": 9320.0,
       "prev_settle": 9352.0,
-      "change": -21.0,
-      "volume": 636899,
-      "open_interest": 575310
+      "change": -2.0,
+      "volume": 632468,
+      "open_interest": 605926
     }
   ]
 }
